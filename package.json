@@ -1,0 +1,32 @@
+{
+  "name": "latest-project",
+  "version": "1.0.0",
+  "description": "Playwright automation framework using Page Object Model (POM)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:login": "playwright test 1_login.spec.js",
+    "test:homepage": "playwright test 2_homepage.spec.js",
+    "test:checkout": "playwright test 3_checkout.spec.js",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "pom",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.2"
+  }
+}

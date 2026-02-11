@@ -1,0 +1,47 @@
+{
+  "users": {
+    "visualUser": {
+      "username": "visual_user",
+      "password": "secret_sauce",
+      "firstName": "Visual",
+      "lastName": "User",
+      "zipCode": "12345"
+    },
+    "standardUser": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "firstName": "Standard",
+      "lastName": "User",
+      "zipCode": "54321"
+    },
+    "performanceGlitchUser": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "firstName": "Perf",
+      "lastName": "Glitch",
+      "zipCode": "99999"
+    }
+  },
+  "checkout": {
+    "testCheckout1": {
+      "firstName": "somu",
+      "lastName": "s",
+      "postalCode": "60018"
+    },
+    "testCheckout2": {
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "10001"
+    },
+    "testCheckout3": {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "postalCode": "90210"
+    }
+  },
+  "products": {
+    "backpack": "Sauce Labs Backpack",
+    "bikeLight": "Sauce Labs Bike Light",
+    "shirt": "test.allthethings() T-Shirt (Red)"
+  }
+}
